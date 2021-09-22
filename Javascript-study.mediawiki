@@ -7,5 +7,23 @@ Statement : 하나 또는 여러개의 표현식이 모여서 문장을 나타�
 Keyword :키워드는 예약이 되어 있음. 변수명, 함수명 등은 사용할 수 없음
 
 Reserved word : 예약어. 이미 특수한 목적으로 지정되어 있는 단어들
+  ex) var, reture, break,case, catch, function, for 등은 함수명,변수명으로 사용할 수 없음
 
-var, reture, break,case, catch, function, for 등은 함수명,변수명으로 사용할 수 없음
+Identifier : 식별자, 코드 내의 변수, 함수 혹성 속성을 식별하는 문자열, 대소문자 구분, 유니코드문자,$,_,0~9 사용가능. 숫자가 뒤에 나올 수 있는데 첫글자로 사용못함
+  ex) var name='Mark'; // 여기서는 name이 식별자임
+  ex) var $name='nana'; //여기서는 $name이 식별자임
+  ex) var _name='suji'; //여기서는 _name이 식별자임
+
+comments : 주석, 소스코드를 이해할 수 있도록 돕는 역할이며, 소스작동에 영향을 미치지지 않음
+  ex)  //한줄일 경우 주석처리
+       /* 여기는 여러줄 주석처리
+          여기도 주석처리됨 */
+
+variable : 변수, 변수는 값을 할당할 수 있으며, 값이 변할 수 있음. 프로그래밍하면서 값을 재할당할 수 있음.
+ ex) let result=false;  
+     if( 10%5 ==0) { result = true; }
+     console.log(result);
+   
+constant : 상수, 상수는 값을 변경할 수 없으므로 선언하면서 값을 할당해야 함. const sum=15; const name="sum";
+  상수선언은 const 사용함
+  ex) const sum = 5+10;
