@@ -20,10 +20,18 @@ comments : 주석, 소스코드를 이해할 수 있도록 돕는 역할이며, 
           여기도 주석처리됨 */
 
 variable : 변수, 변수는 값을 할당할 수 있으며, 값이 변할 수 있음. 프로그래밍하면서 값을 재할당할 수 있음.
-  ex) let result=false;  
-     if( 10%5 ==0) { result = true; }
-     console.log(result);
+    let result=false;    //result 변수가 처음에는 false였지만,
+   if( 10%5 ==0) { result = true; }
+   console.log(result);  // log출력시 true로 바뀌었음.
    
 constant : 상수, 상수는 값을 변경할 수 없으므로 선언하면서 값을 할당해야 함. const sum=15; const name="sum";
   상수선언은 const 사용함
   ex) const sum = 5+10;
+
+var : 함수 스코프
+  ex) var a=0;
+      
+
+데이타타입
+-기본타입(Primitive values): Boolean, Null, Undefined, Number, String, Symbol(ES6에 추가됨)
+-객체(objects)
