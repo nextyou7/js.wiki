@@ -20,7 +20,7 @@ comments : 주석, 소스코드를 이해할 수 있도록 돕는 역할이며, 
           여기도 주석처리됨 */
 
 variable : 변수, 변수는 값을 할당할 수 있으며, 값이 변할 수 있음. 프로그래밍하면서 값을 재할당할 수 있음.
- ex) let result=false;  
+  ex) let result=false;  
      if( 10%5 ==0) { result = true; }
      console.log(result);
    
